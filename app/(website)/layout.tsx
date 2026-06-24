@@ -1,5 +1,6 @@
 import React from "react";
 import Footer from "@/components/homepage/footer";
+import AOSInit from "@/components/aos-init";
 import { Navigation } from "@/components/ui/navigation";
 import { Toaster } from "@/components/ui/toaster";
 import Script from "next/script";
@@ -138,6 +139,7 @@ export default function WebsiteLayout({
         }}
       />
 
+      <AOSInit />
       <Navigation />
       <Toaster />
 

@@ -45,7 +45,7 @@ export default function Subscriber() {
   };
 
   return (
-    <div className=" flex gap-4 mb-12">
+    <div className=" flex flex-col gap-4 mb-12">
       <form
         onSubmit={handleSubmit(onSubmit)}
         className="flex flex-col-reverse md:flex-row items-center gap-4 w-full"
@@ -65,7 +65,7 @@ export default function Subscriber() {
             type="email"
             placeholder="Enter your email"
             className="border-2 border-gray-900 md:w-96 text-sm md:text-base placeholder:text-gray-400"
-            {...register("mail")} // ✅ must match schema
+            {...register("mail")}
             disabled={isSubmitting}
           />
           {errors.mail && (
@@ -76,3 +76,4 @@ export default function Subscriber() {
     </div>
   );
 }
+

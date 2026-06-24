@@ -10,10 +10,11 @@
   --card-foreground: oklch(0.14 0.00 285.86);
   --popover: oklch(1.00 0 0);
   --popover-foreground: oklch(0.14 0.00 285.86);
-  --primary: oklch(0.27 0.06 17.77);
+  --primary: oklch(0.20 0.05 248);
+
   --primary-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.95 0.03 120.47);
-  --secondary-foreground: oklch(0.95 0.03 120.47);
+  --secondary: oklch(0.90 0.13 96);
+  --secondary-foreground: oklch(0.20 0.05 248);
   --muted: oklch(0.97 0 0);
   --muted-foreground: oklch(0.55 0.02 285.93);
   --accent: oklch(0.97 0 0);
@@ -21,7 +22,7 @@
   --destructive: oklch(0.95 0.03 120.47);
   --border: oklch(0.92 0.00 286.61);
   --input: oklch(0.92 0.00 286.61);
-  --ring: oklch(0.71 0.01 286.09);
+  --ring: oklch(0.20 0.05 248);
   --chart-1: oklch(0.65 0.22 36.85);
   --chart-2: oklch(0.60 0.11 184.15);
   --chart-3: oklch(0.40 0.07 227.18);
@@ -39,10 +40,10 @@
   --font-sans: 'Geist', 'Geist Fallback', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   --font-serif: "Geist", "Geist Fallback", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
   --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-   --font-twcen: "Century Gothic", "Tw Cen MT", "Geist", sans-serif;
+  --font-twcen: "Century Gothic", "Tw Cen MT", "Geist", sans-serif;
 
   --radius: 0.625rem;
-  
+
   --shadow-2xs: 0 1px 3px 0px oklch(0.00 0 0 / 0.05);
   --shadow-xs: 0 1px 3px 0px oklch(0.00 0 0 / 0.05);
   --shadow-sm: 0 1px 3px 0px oklch(0.00 0 0 / 0.10), 0 1px 2px -1px oklch(0.00 0 0 / 0.10);
@@ -51,7 +52,7 @@
   --shadow-lg: 0 1px 3px 0px oklch(0.00 0 0 / 0.10), 0 4px 6px -1px oklch(0.00 0 0 / 0.10);
   --shadow-xl: 0 1px 3px 0px oklch(0.00 0 0 / 0.10), 0 8px 10px -1px oklch(0.00 0 0 / 0.10);
   --shadow-2xl: 0 1px 3px 0px oklch(0.00 0 0 / 0.25);
-  
+
 }
 
 .dark {
@@ -86,7 +87,7 @@
   --sidebar-accent-foreground: oklch(0.99 0 0);
   --sidebar-border: oklch(1.00 0 0 / 10%);
   --sidebar-ring: oklch(0.55 0.02 285.93);
-  
+
   --shadow-2xs: 0 1px 3px 0px oklch(0.00 0 0 / 0.05);
   --shadow-xs: 0 1px 3px 0px oklch(0.00 0 0 / 0.05);
   --shadow-sm: 0 1px 3px 0px oklch(0.00 0 0 / 0.10), 0 1px 2px -1px oklch(0.00 0 0 / 0.10);

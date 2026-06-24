@@ -3,11 +3,7 @@
 import { motion } from "framer-motion";
 import { MapPin, Navigation2 } from "lucide-react";
 import Image from "next/image";
-<<<<<<< HEAD
 import nepalmap from "../../app/nepal-map-map-of-nepal-removebg-preview.webp";
-=======
-import nepalmap from "../../app/nepal-map-map-of-nepal-removebg-preview.webp"; 
->>>>>>> 03007620da6bed5610d66a0a8533d7ca750135cd
 
 export function RouteMapSection() {
   return (
@@ -38,7 +34,7 @@ export function RouteMapSection() {
               />
 
               {/* Kathmandu Point */}
-                   
+
               <motion.div
                 initial={{ scale: 0 }}
                 whileInView={{ scale: 1 }}

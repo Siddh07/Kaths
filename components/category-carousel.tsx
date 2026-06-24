@@ -14,8 +14,35 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 interface CategoryCarouselProps {
-  categories: Categories[];
+  categories: Categories[] | null;
 }
+
+
+const categories = [{
+  id: "1",
+  name: "Cashmere",
+  image: "/screen.png",
+}, {
+  id: "2",
+  name: "Pashmina",
+  image: "/screen.png",
+}, {
+  id: "3",
+  name: "Wool",
+  image: "/screen.png",
+}, {
+  id: "4",
+  name: "Silk",
+  image: "/screen.png",
+}, {
+  id: "5",
+  name: "Cotton",
+  image: "/screen.png",
+}, {
+  id: "6",
+  name: "Accessories",
+  image: "/screen.png",
+},]
 
 export function CategoryCarousel({ categories }: CategoryCarouselProps) {
   return (

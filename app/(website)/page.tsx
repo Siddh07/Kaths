@@ -6,7 +6,7 @@ import { getCategories } from "@/actions/category";
 import dynamic from "next/dynamic";
 import { Suspense } from "react";
 import Loader from "@/components/loader";
-import CashmerInfo from "@/components/homepage/cashmere-info";
+import { LegacySection } from "@/components/homepage/cashmere-info";
 import TextSection from "@/components/homepage/text-section";
 import ProductSection from "@/components/product/product-section";
 
@@ -131,7 +131,7 @@ export default async function Page() {
 
         <article aria-labelledby="heritage-heading" className="bg-stone-50">
           <h2 id="heritage-heading" className="sr-only">Our Himalayan Pashmina Heritage</h2>
-          <CashmerInfo />
+          <LegacySection />
         </article>
 
         <section aria-labelledby="featured-products-heading" className="py-12">
