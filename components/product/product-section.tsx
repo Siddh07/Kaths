@@ -6,10 +6,10 @@ import ProductCard from "../product-card";
 import PageTextHeading from "../website/page-text-heading";
 
 const dummyProducts: IProductPreview[] = [
-  { id: "1", name: "Product 1", slug: "product-1", thumbnail1: "/screen.png", category_name: "Cashmere", new_arrival: false, created_at: new Date(), updated_at: new Date() },
-  { id: "2", name: "Product 2", slug: "product-2", thumbnail1: "/screen.png", category_name: "Cashmere", new_arrival: false, created_at: new Date(), updated_at: new Date() },
-  { id: "3", name: "Product 3", slug: "product-3", thumbnail1: "/screen.png", category_name: "Pashmina", new_arrival: true, created_at: new Date(), updated_at: new Date() },
-  { id: "4", name: "Product 4", slug: "product-4", thumbnail1: "/screen.png", category_name: "Pashmina", new_arrival: false, created_at: new Date(), updated_at: new Date() },
+  { id: "1", name: "Product 1", thumbnail1: "/screen.png", category_name: "Cashmere", new_arrival: false, created_at: new Date(), updated_at: new Date() },
+  { id: "2", name: "Product 2", thumbnail1: "/screen.png", category_name: "Cashmere", new_arrival: false, created_at: new Date(), updated_at: new Date() },
+  { id: "3", name: "Product 3", thumbnail1: "/screen.png", category_name: "Pashmina", new_arrival: true, created_at: new Date(), updated_at: new Date() },
+  { id: "4", name: "Product 4", thumbnail1: "/screen.png", category_name: "Pashmina", new_arrival: false, created_at: new Date(), updated_at: new Date() },
 ];
 
 export default function ProductSection() {
@@ -32,7 +32,7 @@ export default function ProductSection() {
         </div>
         <div className="mt-6 flex items-center justify-center gap-1 text-lg">
           <Link
-            href="/products"
+            href='/'
             className="flex items-center gap-1 text-primary font-medium hover:underline group"
           >
             <p className="underline cursor-pointer">View all</p>

@@ -10,7 +10,7 @@ export interface ICategory {
 export interface IProductPreview {
   id: string;
   name: string;
-  slug: string;
+  slug?: string;
   thumbnail1: string;
   category_name?: string | null;
   new_arrival?: boolean | null;
@@ -25,7 +25,7 @@ export interface IProduct {
   thumbnail1: string;
   thumbnail2: string | null;
   thumbnail3: string | null;
-  top_description: string |null;
+  top_description: string | null;
   left_description: string | null;
   bottom_description: string | null;
   design_number: string | null;

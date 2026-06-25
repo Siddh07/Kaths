@@ -1,4 +1,3 @@
-import { HeroSection } from "@/components/sections/hero-section";
 import { getBanners } from "@/actions/banner";
 import { CategoryCarousel } from "@/components/category-carousel";
 import { getCategories } from "@/actions/category";
@@ -9,6 +8,7 @@ import Loader from "@/components/loader";
 import { LegacySection } from "@/components/homepage/cashmere-info";
 import TextSection from "@/components/homepage/text-section";
 import ProductSection from "@/components/product/product-section";
+import HeroSection from "@/components/herosection";
 
 // SEO Imports
 import { Metadata } from "next";
@@ -116,7 +116,22 @@ export default async function Page() {
 
       <main>
         {/* Hero Section - Captures primary visual attention */}
-        <HeroSection banners={bannerResponse.data || []} />
+
+
+        <HeroSection />
+        {/* <HeroSection banners={bannerResponse.data || []} /> */}
+
+
+
+
+
+
+
+
+
+
+
+
 
         {/* 3. SEMANTIC SECTIONING WITH TARGETED HEADINGS */}
         <section aria-labelledby="category-heading" className="py-8">

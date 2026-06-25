@@ -11,24 +11,22 @@ import { ArrowRight } from "lucide-react";
 
 export default function ProductCard({ product }: { product: IProductPreview }) {
   return (
-    // <div className="relative flex flex-col overflow-hidden rounded-md bg-primary/10 border-primary/10 hover:border-secondary group transition-all duration-300">
     <div>
       <Link
         prefetch={true}
-        href={`/products/${product.slug}`}
+        href="/"
         className="block relative"
       >
-        {/* <div className="relative h-48 md:h-64 overflow-hidden m-1.5  rounded-md bg-white"> */}
-          <Image
-            src={product.thumbnail1 || "/placeholder.svg"}
-            alt={product.name}
-            height={100}
-            width={100}
-            priority
-            quality={100}
-            unoptimized={true}
-            className="w-full h-48 md:h-[400px] transition-transform duration-300 ease-in-out group-hover:scale-110"
-          />
+        <Image
+          src={product.thumbnail1 || "/placeholder.svg"}
+          alt={product.name}
+          height={100}
+          width={100}
+          priority
+          quality={100}
+          unoptimized={true}
+          className="w-full h-48 md:h-[400px] transition-transform duration-300 ease-in-out group-hover:scale-110"
+        />
         {/* </div> */}
 
         <div className="px-2.5 flex flex-col items-center justify-center md:px-5 py-1.5 md:py-3 space-y-1">
@@ -47,10 +45,7 @@ export default function ProductCard({ product }: { product: IProductPreview }) {
           </motion.div>
         </div>
 
-        {/* <motion.div
-          whileHover={{ opacity: 0.7 }}
-          className="absolute inset-0 bg-gradient-to-t from-primary/10 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-50"
-        /> */}
+
       </Link>
     </div>
   );

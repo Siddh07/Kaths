@@ -168,7 +168,7 @@ export default function Footer() {
       </div>
 
       {/* Subscriber */}
-      <div className="w-full flex items-center md:justify-center mb-2">
+      <div className="w-full flex items-center md:justify-center ">
         <Subscriber />
       </div>
 
